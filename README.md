@@ -2,6 +2,8 @@
 
 A static, bilingual (English / Arabic), privacy-first website whose visual system is based on **Media Converter v0.4.8 Build 21**.
 
+> **AI contributors / ChatGPT:** Before adding or editing any page, read [AGENTS.md](AGENTS.md). Every change must preserve the existing visual identity, page structure, Arabic/English parity, RTL/LTR behavior, and verified legal/privacy wording. Do not silently change the site's style or publish claims unsupported by the current app build.
+
 ## Visual source of truth
 - App icon: directly downscaled from the bundled Media Converter AppIcon asset.
 - Core palette: native `UrbanistTone` and `NF03UrbanistPalette` in the SwiftUI source (`#2E2E2E`, `#85B9C9`, `#FAD349`, `#F6F6F6`, and sage/porcelain fog).
